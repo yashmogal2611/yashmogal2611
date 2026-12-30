@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="495px" height="195px" role="img" aria-label="Live GitHub Language and Repository Telemetry">
+  <defs>
+    <linearGradient id="gh-card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b080c" />
+      <stop offset="100%" stop-color="#120c1f" />
+    </linearGradient>
+    <clipPath id="lang-bar-clip">
+      <rect x="22" y="48" width="451" height="10" rx="5" />
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="493" height="193" rx="6" fill="url(#gh-card-bg)" stroke="#2a1b3d" stroke-width="1.2" />
+
+  <!-- Header -->
+  <circle cx="24" cy="24" r="3.5" fill="#c2a4ff">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite" />
+  </circle>
+  <text x="35" y="28" fill="#c2a4ff" font-size="11.5" font-weight="700" font-family="'Cascadia Code', ui-monospace, monospace" letter-spacing="1.1">GITHUB TELEMETRY // CODE MIX</text>
+  <text x="473" y="28" text-anchor="end" fill="#22d3ee" font-size="11" font-weight="700" font-family="'Cascadia Code', ui-monospace, monospace">REPOS: 6</text>
+
+  <!-- Segmented Language Bar -->
+  <rect x="22" y="48" width="451" height="10" rx="5" fill="#181124" />
+  <g clip-path="url(#lang-bar-clip)">
+    <rect x="22.00" y="48" width="177.64" height="10" fill="#fb923c" /><rect x="199.64" y="48" width="118.21" height="10" fill="#22d3ee" /><rect x="317.84" y="48" width="85.72" height="10" fill="#c2a4ff" /><rect x="403.57" y="48" width="38.62" height="10" fill="#facc15" /><rect x="442.19" y="48" width="21.74" height="10" fill="#fb8dff" /><rect x="463.92" y="48" width="9.08" height="10" fill="#6b5c85" />
+  </g>
+
+  <!-- Language Breakdown Legend -->
+  <circle cx="24" cy="76" r="4.2" fill="#fb923c" /><text x="35" y="80" fill="#eae5ec" font-size="11.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif">Jupyter Notebook</text><text x="228" y="80" text-anchor="end" fill="#9a8cb3" font-size="11" font-family="'Cascadia Code', ui-monospace, monospace">39.4%</text><circle cx="252" cy="76" r="4.2" fill="#22d3ee" /><text x="263" y="80" fill="#eae5ec" font-size="11.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif">Python</text><text x="456" y="80" text-anchor="end" fill="#9a8cb3" font-size="11" font-family="'Cascadia Code', ui-monospace, monospace">26.2%</text><circle cx="24" cy="98" r="4.2" fill="#c2a4ff" /><text x="35" y="102" fill="#eae5ec" font-size="11.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif">TypeScript</text><text x="228" y="102" text-anchor="end" fill="#9a8cb3" font-size="11" font-family="'Cascadia Code', ui-monospace, monospace">19.0%</text><circle cx="252" cy="98" r="4.2" fill="#facc15" /><text x="263" y="102" fill="#eae5ec" font-size="11.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif">JavaScript</text><text x="456" y="102" text-anchor="end" fill="#9a8cb3" font-size="11" font-family="'Cascadia Code', ui-monospace, monospace">8.6%</text><circle cx="24" cy="120" r="4.2" fill="#fb8dff" /><text x="35" y="124" fill="#eae5ec" font-size="11.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif">CSS</text><text x="228" y="124" text-anchor="end" fill="#9a8cb3" font-size="11" font-family="'Cascadia Code', ui-monospace, monospace">4.8%</text><circle cx="252" cy="120" r="4.2" fill="#6b5c85" /><text x="263" y="124" fill="#eae5ec" font-size="11.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif">Other</text><text x="456" y="124" text-anchor="end" fill="#9a8cb3" font-size="11" font-family="'Cascadia Code', ui-monospace, monospace">2.0%</text>
+
+  <!-- Bottom Telemetry Strip -->
+  <line x1="22" y1="136" x2="473" y2="136" stroke="#2a1b3d" stroke-width="1" />
+  <text x="22" y="154" fill="#9a8cb3" font-size="9" font-weight="600" font-family="'Cascadia Code', ui-monospace, monospace" letter-spacing="0.8">STARS</text><text x="22" y="173" fill="#fb8dff" font-size="14" font-weight="700" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif">0</text><line x1="129" y1="142" x2="129" y2="178" stroke="#2a1b3d" stroke-width="1" /><text x="136" y="154" fill="#9a8cb3" font-size="9" font-weight="600" font-family="'Cascadia Code', ui-monospace, monospace" letter-spacing="0.8">CODE FOOTPRINT</text><text x="136" y="173" fill="#22d3ee" font-size="14" font-weight="700" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif">2.56 MB</text><line x1="243" y1="142" x2="243" y2="178" stroke="#2a1b3d" stroke-width="1" /><text x="250" y="154" fill="#9a8cb3" font-size="9" font-weight="600" font-family="'Cascadia Code', ui-monospace, monospace" letter-spacing="0.8">ACTIVE PROJECTS</text><text x="250" y="173" fill="#34d399" font-size="14" font-weight="700" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif">5</text><line x1="357" y1="142" x2="357" y2="178" stroke="#2a1b3d" stroke-width="1" /><text x="364" y="154" fill="#9a8cb3" font-size="9" font-weight="600" font-family="'Cascadia Code', ui-monospace, monospace" letter-spacing="0.8">SYNCED (UTC)</text><text x="364" y="173" fill="#c2a4ff" font-size="14" font-weight="700" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif">2026-12-30</text>
+</svg>
