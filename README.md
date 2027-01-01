@@ -235,12 +235,13 @@ flowchart LR
 <!-- DYNAMIC:REPOS:START -->
 | Repository | Primary Stack | Focus | Last Activity | Updated (UTC) |
 | :--- | :--- | :--- | :--- | :--- |
+| [**`AZ4C-Work`**](https://github.com/yashmogal2611/AZ4C-Work) | `Python` | Engineering repository | ![Last Commit](https://img.shields.io/github/last-commit/yashmogal2611/AZ4C-Work?style=flat-square&label=&color=7f40ff&labelColor=0b080c) | `2026-12-31` |
 | [**`Deepfake-Detector`**](https://github.com/yashmogal2611/Deepfake-Detector) | `Python` | 3-Model CNN/ViT Deepfake Ensemble with MTCNN & Grad-CAM Explainability | ![Last Commit](https://img.shields.io/github/last-commit/yashmogal2611/Deepfake-Detector?style=flat-square&label=&color=7f40ff&labelColor=0b080c) | `2026-12-24` |
 | [**`Regenerative-Crop-Rotation-Recommender`**](https://github.com/yashmogal2611/Regenerative-Crop-Rotation-Recommender) | `Jupyter Notebook` | 99.55% Random Forest Crop Prediction, SHAP & 4-Season Rotation Planner | ![Last Commit](https://img.shields.io/github/last-commit/yashmogal2611/Regenerative-Crop-Rotation-Recommender?style=flat-square&label=&color=7f40ff&labelColor=0b080c) | `2026-12-19` |
 | [**`ProcureAI`**](https://github.com/yashmogal2611/ProcureAI) | `Jupyter Notebook` | AI Construction BOQ Forecasting, IndiaMART Scraper & MCDA Vendor Platform | ![Last Commit](https://img.shields.io/github/last-commit/yashmogal2611/ProcureAI?style=flat-square&label=&color=7f40ff&labelColor=0b080c) | `2026-12-19` |
 | [**`CrediWise-Personalized-Loan-Recommendation-System`**](https://github.com/yashmogal2611/CrediWise-Personalized-Loan-Recommendation-System) | `Python` | Calibrated XGBoost PD Underwriting, SHAP & Gemini GenAI Loan System | ![Last Commit](https://img.shields.io/github/last-commit/yashmogal2611/CrediWise-Personalized-Loan-Recommendation-System?style=flat-square&label=&color=7f40ff&labelColor=0b080c) | `2026-12-19` |
 
-<sub>🔄 Auto-synced daily via GitHub Actions (`5` public repos • `2.45 MB` total language footprint • Last sync: `2026-12-31 09:59 UTC`)</sub>
+<sub>🔄 Auto-synced daily via GitHub Actions (`6` public repos • `2.57 MB` total language footprint • Last sync: `2027-01-01 10:30 UTC`)</sub>
 <!-- DYNAMIC:REPOS:END -->
 
 <br />
